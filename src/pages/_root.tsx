@@ -12,6 +12,7 @@ export default async function RootElement({
   return (
     <html lang={site.locale} suppressHydrationWarning>
       <head>
+        <meta charSet="utf-8" />
         <link
           rel="icon"
           href={`${site.branding}/icon.svg`}
