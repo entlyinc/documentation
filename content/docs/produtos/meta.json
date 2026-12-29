@@ -1,0 +1,5 @@
+{
+  "title": "Produtos",
+  "icon": "package",
+  "pages": ["criar-produto"]
+}

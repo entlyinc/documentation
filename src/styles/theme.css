@@ -1,0 +1,88 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --surface: #fafafa;
+  --muted: #525252;
+  --line: #e4e4e7;
+  --connector: #d4d4d8;
+  --hover: #f7f7f8;
+  --selected: #f4f4f5;
+  --ring: #737373;
+  --warning: #805b16;
+  --destructive: #ab3f40;
+  --overlay: #00000050;
+  --docs-radius: 0.375rem;
+  --docs-gutter: clamp(1.125rem, 3.25vw, 3.5rem);
+  --docs-header: 3.5rem;
+  --docs-sidebar: 16rem;
+  --docs-toc: 15rem;
+  --docs-index: 75rem;
+  --docs-article: 53rem;
+  --docs-nav-row: 2rem;
+  --docs-speed: 160ms;
+  --docs-expand: 190ms;
+  --docs-icon: 1rem;
+  --docs-ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --color-fd-background: var(--background);
+  --color-fd-foreground: var(--foreground);
+  --color-fd-card: var(--surface);
+  --color-fd-card-foreground: var(--foreground);
+  --color-fd-muted: var(--hover);
+  --color-fd-muted-foreground: var(--muted);
+  --color-fd-secondary: var(--surface);
+  --color-fd-secondary-foreground: var(--foreground);
+  --color-fd-accent: var(--selected);
+  --color-fd-accent-foreground: var(--foreground);
+  --color-fd-border: var(--line);
+  --color-fd-primary: var(--foreground);
+  --color-fd-primary-foreground: var(--background);
+  --color-fd-popover: var(--background);
+  --color-fd-popover-foreground: var(--foreground);
+  --color-fd-ring: var(--ring);
+  --color-fd-destructive: var(--destructive);
+}
+.dark {
+  --background: #000000;
+  --foreground: #ededed;
+  --surface: #0a0a0a;
+  --muted: #a3a3a3;
+  --line: #262626;
+  --connector: #404040;
+  --hover: #101010;
+  --selected: #171717;
+  --ring: #a3a3a3;
+  --warning: #e2bd73;
+  --destructive: #f4a3a3;
+  --overlay: #000000b3;
+}
+html {
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--muted) 30%, transparent)
+    var(--background);
+}
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+::selection {
+  background: color-mix(in srgb, var(--foreground) 20%, var(--background));
+  color: var(--foreground);
+}
+:where(a, button, input, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --docs-speed: 0.01ms;
+    --docs-expand: 0.01ms;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms;
+    animation-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,22 @@
+---
+title: "Entrega automática no Discord"
+description: "Veja como a confirmação do pagamento leva à entrega do cargo e o que conferir se o VIP não aparecer."
+icon: orders
+---
+
+O fluxo da Ently foi desenhado para atribuir um cargo ao comprador depois que o provedor confirma o pagamento. Para um passe VIP, o benefício só está entregue quando o membro vê o cargo e consegue abrir o canal.
+
+## O que precisa estar pronto
+
+1. O produto deve indicar qual cargo ele entrega.
+2. O servidor precisa estar conectado, e o comprador precisa ser membro dele com a conta correta.
+3. O bot precisa poder gerenciar o cargo. Consulte [Cargos e permissões](/docs/comunidades/cargos-e-permissoes).
+4. O pagamento precisa estar confirmado pelo provedor.
+
+<Flow steps={["Pagamento confirmado", "Localizar o cargo e o membro", "Entregar o acesso"]} />
+
+## Quando a entrega não termina
+
+Se o pagamento aparecer como aprovado, compare o produto vendido com o cargo esperado. Se o cargo está presente e o canal não abre, vá direto às permissões do canal. Se não houver confirmação do pagamento, verifique a transação antes de mexer no Discord.
+
+Não há confirmação de retentativas ou remoção automática depois de expiração ou reembolso. Consulte a [disponibilidade do produto](/docs/disponibilidade) e [resolva o pedido por etapa](/docs/pedidos/diagnosticar-um-pedido).

@@ -1,0 +1,7 @@
+{
+  "title": "Desenvolvedores",
+  "root": true,
+  "icon": "code",
+  "pagesIndex": "index",
+  "pages": ["introducao", "guias", "api", "reference", "webhooks"]
+}

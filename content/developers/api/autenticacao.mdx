@@ -1,0 +1,17 @@
+---
+title: "Autenticação e credenciais"
+description: "Entenda o papel de uma chave ou token de API e saiba como proteger credenciais no seu aplicativo."
+icon: key
+---
+
+Uma chave ou um token de API identifica quem faz uma requisição. Em uma integração, essa credencial pode determinar a quais dados a aplicação tem acesso. O login com Discord usado por uma pessoa no painel é um fluxo separado.
+
+## Guarde a credencial no servidor
+
+- Use as configurações privadas do ambiente ou um gerenciador de segredos. Evite guardar chaves no repositório ou no navegador.
+- Ao registrar uma falha, anote a hora, a operação e o código de resposta. Remova tokens e dados de compradores do registro.
+- Se uma credencial for exposta, use o processo oficial de revogação do serviço que a emitiu e substitua a credencial onde for usada.
+
+<Callout title="Chaves da Ently" type="security">
+A Ently ainda não publica um esquema de autenticação para integrações. A [referência da API](/developers/reference) reúne o que está confirmado.
+</Callout>

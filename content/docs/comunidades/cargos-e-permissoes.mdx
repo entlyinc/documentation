@@ -1,0 +1,45 @@
+---
+title: "Cargos e permissões no Discord"
+description: "Crie um cargo VIP, permita acesso ao canal e confira se o bot consegue atribuí-lo."
+---
+
+Use um cargo **VIP** separado dos cargos de staff. Você vai usá-lo para abrir os canais vendidos, sem dar ao comprador poderes administrativos.
+
+## Configure o cargo e os canais
+
+<Steps>
+  <Step title="Crie o cargo VIP">
+
+Nas configurações do servidor do Discord, abra **Cargos** e crie o cargo que representa o passe.
+
+  </Step>
+  <Step title="Libere o canal para o cargo">
+
+Abra as permissões do canal ou da categoria. Conceda **Ver canal** ao VIP. Se o canal for exclusivo, confira se `@everyone` ou outro cargo já tem acesso.
+
+  </Step>
+  <Step title="Teste com um membro comum">
+
+Com autorização do membro, confira se ele vê o canal com o cargo e se deixa de vê-lo ao perder o cargo. Uma conta administrativa pode ver o canal mesmo sem VIP.
+
+  </Step>
+</Steps>
+
+## Posicione o cargo na hierarquia
+
+O bot precisa da permissão **Gerenciar cargos**. Na lista do Discord, o cargo mais alto do bot precisa ficar acima de **VIP**. Mantenha seus cargos administrativos acima do bot. O Discord não permite que ele atribua cargos gerenciados automaticamente por outra integração.
+
+<Callout title="Proteja os cargos de staff" type="security">
+Conceder a permissão Administrador não muda a posição do bot na hierarquia. Ajuste a ordem dos cargos e conceda só as permissões necessárias.
+</Callout>
+
+## Resolva uma falha de acesso
+
+| O que aconteceu | Onde conferir |
+| --- | --- |
+| O cargo nem aparece no membro | Confira servidor, conta do comprador e posição do cargo em relação ao bot. |
+| O cargo aparece, mas o canal não abre | Confira **Ver canal** e as permissões da categoria ou canal. |
+| A pessoa já saiu do servidor | Confirme com ela o endereço oficial da comunidade e a conta que receberá o cargo. |
+| Você excluiu e recriou o cargo | Revise qual cargo está vinculado ao produto. O Discord trata o novo cargo como outro registro, mesmo quando o nome é igual. |
+
+Veja as [regras oficiais de cargos do Discord](https://support.discord.com/hc/en-us/articles/214836687-Discord-Roles-and-Permissions) ou siga [a investigação do pedido](/docs/pedidos/diagnosticar-um-pedido) se houver um pagamento.

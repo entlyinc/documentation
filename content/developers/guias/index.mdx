@@ -1,0 +1,46 @@
+---
+title: "Acompanhe pagamentos e entregas"
+description: "Use um exemplo em TypeScript para identificar pedidos pagos cujo cargo VIP ainda não foi entregue."
+icon: security
+---
+
+Você pode testar a lógica de atendimento numa aplicação própria antes de conectar uma API. Neste exemplo, a compra de um Passe VIP foi paga, mas o membro ainda não tem o cargo.
+
+## Detecte quando a compra precisa de atenção
+
+<Tabs items={["TypeScript", "Checklist"]}>
+<Tab value="TypeScript">
+
+Salve o código abaixo como `revisar-entrega.ts`. Os dados são ilustrativos e não vêm da API da Ently. Execute com `bun revisar-entrega.ts`. Não é necessário usar uma chave nem entrar no Discord.
+
+```ts title="revisar-entrega.ts"
+type Compra = {
+  pagamentoConfirmado: boolean;
+  cargoEntregue: boolean;
+};
+
+function precisaRevisarEntrega(compra: Compra): boolean {
+  return compra.pagamentoConfirmado && !compra.cargoEntregue;
+}
+
+const passeVip = { pagamentoConfirmado: true, cargoEntregue: false };
+console.log(precisaRevisarEntrega(passeVip) ? "Revisar entrega" : "Sem revisão de entrega");
+```
+
+A saída esperada é **Revisar entrega**. Para simular a entrega concluída, troque `cargoEntregue` para `true`. Se o pagamento não estiver confirmado, essa regra também não pede uma revisão de entrega. Nesse caso, a tarefa é verificar o pagamento.
+
+</Tab>
+<Tab value="Checklist">
+
+1. Anote o identificador da compra e confira se o pagamento foi confirmado.
+2. Verifique se o comprador recebeu o cargo no servidor certo.
+3. Se o pagamento foi confirmado e o cargo está ausente, encaminhe a análise para a equipe do Discord.
+
+</Tab>
+</Tabs>
+
+### Se a verificação não funcionar
+
+Use valores booleanos. O texto `"false"` não é o mesmo que o booleano `false`. Se você receber texto ou outro formato de um serviço, valide os dados seguindo o contrato desse serviço antes de chamar a função.
+
+Para resolver um pedido de verdade, siga [o diagnóstico de pagamento e entrega](/docs/pedidos/diagnosticar-um-pedido).

@@ -1,0 +1,24 @@
+{
+  "title": "Plataforma",
+  "root": true,
+  "pagesIndex": "index",
+  "pages": [
+    "---Primeiros passos---",
+    "primeiros-passos",
+    "disponibilidade",
+    "---Plataforma---",
+    "lojas",
+    "produtos",
+    "pedidos",
+    "pagamentos",
+    "planos-e-cobranca",
+    "---Integrações---",
+    "comunidades",
+    "automacoes",
+    "---Central de ajuda---",
+    "seguranca",
+    "para-compradores",
+    "perguntas-frequentes",
+    "suporte"
+  ]
+}

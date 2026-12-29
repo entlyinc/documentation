@@ -1,0 +1,36 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="64"
+  height="64"
+  viewBox="0 0 64 64"
+>
+  <style>
+    :root {
+      --background: #171717;
+      --foreground: #fafafa;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #fafafa;
+        --foreground: #171717;
+      }
+    }
+  </style>
+
+  <rect
+    width="64"
+    height="64"
+    rx="14"
+    fill="var(--background, #171717)"
+  />
+
+  <g
+    transform="translate(9.0525 4.53) scale(.67)"
+    fill="var(--foreground, #fafafa)"
+  >
+    <path d="M10 38L44 4V38Z"/>
+    <path d="M4 44H38L4 78Z"/>
+    <path d="M30.5 60L64.5 26V60Z"/>
+  </g>
+</svg>

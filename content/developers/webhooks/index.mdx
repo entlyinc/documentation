@@ -1,0 +1,17 @@
+---
+title: "Entenda os webhooks"
+description: "Veja como notificações de pagamento funcionam e como testar sua aplicação antes de uma integração real."
+icon: webhook
+---
+
+Um **webhook** é uma notificação que um sistema envia a outro. Em um fluxo de comércio, uma confirmação de pagamento poderia avisar uma ferramenta de atendimento. Esse exemplo explica o conceito. A Ently ainda não publicou um catálogo de eventos.
+
+## Teste como sua aplicação reage a uma notificação
+
+Simule a mesma notificação de compra duas vezes. A aplicação deve manter um único pedido local. Depois, simule uma notificação atrasada. Confira se ela não desfaz uma confirmação que você já verificou.
+
+### Use dados do seu próprio teste
+
+Crie um identificador local e uma situação de pagamento de exemplo. Com o contrato oficial, você poderá usar os identificadores, os nomes dos eventos e os critérios de tratamento previstos pela integração.
+
+Para conferir se há eventos, regras de assinatura ou retentativas publicados, veja a [referência da API](/developers/reference).
