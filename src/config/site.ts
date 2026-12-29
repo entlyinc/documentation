@@ -1,7 +1,9 @@
 export const site = {
   name: "Documentação da Ently",
   locale: "pt-BR",
-  origin: "https://docs.ently.com.br",
+  origin:
+    import.meta.env.VITE_ENTLY_DOCS_ORIGIN ??
+    "https://ently-docs.joao-rbrosa.workers.dev",
   website: "https://ently.com.br",
   dashboard: "https://app.ently.com.br",
   support: "/docs/suporte",

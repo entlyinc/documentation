@@ -4,3 +4,6 @@
 dist
 .source
 src/pages.gen.ts
+.wrangler/
+.dev.vars*
+.env*

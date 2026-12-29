@@ -20,9 +20,7 @@ export default async function RootElement({
       </head>
       <body>
         <Provider>
-          <DocumentationLayout>
-            {children}
-          </DocumentationLayout>
+          <DocumentationLayout>{children}</DocumentationLayout>
         </Provider>
       </body>
     </html>
